@@ -18,4 +18,8 @@ New features are developed in the "develop" branch and from time to time this br
    * CMakeLists.txt
    * resources/qpdftools.desktop
 3. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository
-4. Next, you need to update the Debian Package, both in the PPA and in the release
+4. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
+   * debian/changelog
+   * debian/control
+   * debian/postinst
+   * debian/postrm
