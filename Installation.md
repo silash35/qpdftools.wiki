@@ -2,11 +2,12 @@
 
 First of all, understand that the way to install Qpdf Tools depends on your Linux distribution.
 
-If you use Ubuntu, Debian, Linux Mint or another Debian-based distribution (that uses dpkg as a package manager) see the "Debian package" section.
+If you use Ubuntu, Debian, Linux Mint or another Debian-based distribution (that uses dpkg as a package manager) see the "[Debian package
+](#Debian-package)" section.
 
-If you use Arch Linux or any other distribution that supports AUR (like Manjaro), go to the "AUR" section
+If you use Arch Linux or any other distribution that supports AUR (like Manjaro), go to the "[AUR](#AUR)" section
 
-If your Linux distribution is none of these, there is a possibility of "Installing from source". But only follow this tutorial if you know what you are doing. Be careful.
+If your Linux distribution is none of these, there is a possibility of "[Installing from source](#Installing-from-source)". But only follow this tutorial if you know what you are doing. Be careful.
 
 Building packages and maintaining them is a difficult task, we currently do not have the resources to generate packages for other distributions. Much less to port Qpdf Tools for Windows or macOS. If you want to see how to help and make this possible, check the Wiki's "Contributing" page.
 
