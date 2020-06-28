@@ -1,0 +1,40 @@
+# Installation
+
+First of all, understand that the way to install Qpdf Tools depends on your Linux distribution.
+
+If you use Ubuntu, Debian, Linux Mint or another Debian-based distribution (that uses dpkg as a package manager) see the "Debian package" section.
+
+If you use Arch Linux or any other distribution that supports AUR (like Manjaro), go to the "AUR" section
+
+If your Linux distribution is none of these, there is a possibility of "Installing from source". But only follow this tutorial if you know what you are doing. Be careful.
+
+Building packages and maintaining them is a difficult task, we currently do not have the resources to generate packages for other distributions. Much less to port Qpdf Tools for Windows or macOS. If you want to see how to help and make this possible, check the Wiki's "Contributing" page.
+
+## Debian package
+
+## AUR
+
+## Installing from source
+
+Installing from source is not recommended for normal users. Only do this if you already have experience with this process.
+First of all, uninstall any other version of Qpdf Tools (including the .deb package), and install the necessary dependencies: ghostscript (>=9.25), stapler(>=1.0), breeze-icon-theme(>= 5.40), and also Qt5.
+Then do the git clone of the project:
+
+	git clone https://github.com/silash35/qpdftools.git
+
+Check if you have installed the necessary dependencies in your distribution to compile a project in Qt. If you don't know, just install Qtcreator (In Debian-based distros, such as ubuntu and Linux Mint, it is also necessary to install the "qt5-default" package).
+
+Finally, open the terminal in the project folder and run the following commands:
+
+	mkdir build
+	cd build
+	cmake ..
+	make
+
+and then the process of compiling Qpdf Tools will start. To install, run the command below as root (sudo)
+
+	make install
+
+If you want to uninstall the program, you will need to remove each file manually. To do this, run the command below, again as root:
+
+	rm /usr/bin/qpdftools /usr/share/pixmaps/qpdftools.svg /usr/lib/qpdftools/* /usr/share/applications/qpdftools.desktop && rmdir /usr/lib/qpdftools
