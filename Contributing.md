@@ -23,3 +23,10 @@ New features are developed in the "develop" branch and from time to time this br
    * debian/control
    * debian/postinst
    * debian/postrm
+When everything ready, time to run the commands:
+
+`debuild -S`
+
+`debsign qpdftools_VERSION_source.changes`
+
+`dput ppa:silash35/qpdftools qpdftools_VERSION_source.changes`
