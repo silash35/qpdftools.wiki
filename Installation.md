@@ -29,13 +29,15 @@ If your distribution supports AUR, just look for the "qpdftools" package and ins
 
 ## Installing from source
 
-Installing from source is not recommended for normal users. Only do this if you already have experience with this process.
-First of all, uninstall any other version of Qpdf Tools (including the .deb package), and install the necessary dependencies: ghostscript (>=9.25), stapler(>=1.0), breeze-icon-theme(>= 5.40), and also Qt5.
+Installation from source is not recommended for normal users. Do this only if you are already experienced with this process.
+
+First of all, uninstall any other version of Qpdf Tools that are installed (including the .deb package), and install GhostScript and Stapler, after all, Qpdf Tools is just an interface and without them, the program will not work.
+
 Then do the git clone of the project:
 
 	git clone https://github.com/silash35/qpdftools.git
 
-Check if you have installed the necessary dependencies in your distribution to compile a project in Qt. If you don't know, just install Qtcreator (In Debian-based distros, such as ubuntu and Linux Mint, it is also necessary to install the "qt5-default" package).
+Check if you have installed the necessary dependencies in your distribution to compile a project in Qt. If you don't know, just install Qtcreator (In Debian-based distros, such as Ubuntu and Linux Mint, it is also necessary to install the "qt5-default" package).
 
 Finally, open the terminal in the project folder and run the following commands:
 
