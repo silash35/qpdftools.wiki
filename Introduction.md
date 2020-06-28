@@ -1,0 +1,11 @@
+# Qpdf Tools
+
+Qpdf Tools is an easy-to-use Qt interface for [Ghostscript](https://www.ghostscript.com/) and [Stapler](https://github.com/hellerbarde/stapler), which makes it possible for normal users to manage their PDFs.
+
+![The Qpdf Tools home screen](https://github.com/silash35/qpdftools/blob/develop/resources/print.png?raw=true)
+
+With Qpdf Tools, you can easily compress, split, merge, and even rotate your pdf documents.
+
+***
+1. See **installation** page, if you want to install Qpdf Tools
+2. See **Contributing** page, if you want to contribute to this project (Please help)
