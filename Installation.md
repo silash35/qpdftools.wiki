@@ -25,6 +25,8 @@ If for some reason the installation does not work, first open an issue, then man
 
 ## AUR
 
+If your distribution supports AUR, just look for the "qpdftools" package and install it.
+
 ## Installing from source
 
 Installing from source is not recommended for normal users. Only do this if you already have experience with this process.
