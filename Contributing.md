@@ -17,8 +17,16 @@ New features are developed in the "develop" branch and from time to time this br
 2. When a new release is released it is necessary to update the version number in the following project files:
    * CMakeLists.txt
    * resources/qpdftools.desktop
-3. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository
-4. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
+3. If the application's icon was updated, it is necessary to update every available sizes. All you need to is get into the resources directory and run the following commands:
+
+`find . -name "*.png" -type f -delete`
+
+`for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x}x${x}/apps/qpdftools.png -w ${x} qpdftools.svg ; done`
+
+Do not forget to manually update the "hicolor/scalable" folder
+
+4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository
+5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
    * debian/changelog
    * debian/control
    * debian/postinst
