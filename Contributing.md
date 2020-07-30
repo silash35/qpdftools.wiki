@@ -27,7 +27,7 @@ Do not forget to manually update the "hicolor/scalable" folder
 
 4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository.
 
-Remember to run this command inside the AUR repository:
+Remember to run this command inside the AUR repository (ALWAYS the SSH repository, never the HTTPS):
 
 `makepkg --printsrcinfo > .SRCINFO`
 
