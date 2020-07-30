@@ -50,6 +50,8 @@ and then the process of compiling Qpdf Tools will start. To install, run the com
 
 	make install
 
-If you want to uninstall the program, you will need to remove each file manually. To do this, run the command below, again as root:
+If you want to uninstall the program, you will need to remove each file manually. If you are in a hurry you can use the two commands below, they will remove all files installed by the `make install`, but its not recommended that you use then. Use by your own risk:
 
-	rm /usr/bin/qpdftools /usr/share/pixmaps/qpdftools.svg /usr/lib/qpdftools/* /usr/share/applications/qpdftools.desktop && rmdir /usr/lib/qpdftools
+	sudo rm /usr/bin/qpdftools /usr/share/icons/hicolor/256x256/apps/qpdftools.png /usr/share/icons/hicolor/scalable/apps/qpdftools.svg /usr/share/icons/hicolor/96x96/apps/qpdftools.png /usr/share/icons/hicolor/512x512/apps/qpdftools.png /usr/share/icons/hicolor/72x72/apps/qpdftools.png /usr/share/icons/hicolor/16x16/apps/qpdftools.png /usr/share/icons/hicolor/36x36/apps/qpdftools.png /usr/share/icons/hicolor/32x32/apps/qpdftools.png /usr/share/icons/hicolor/192x192/apps/qpdftools.png /usr/share/icons/hicolor/64x64/apps/qpdftools.png /usr/share/icons/hicolor/22x22/apps/qpdftools.png /usr/share/icons/hicolor/24x24/apps/qpdftools.png /usr/share/icons/hicolor/48x48/apps/qpdftools.png /usr/share/icons/hicolor/128x128/apps/qpdftools.png /usr/share/applications/qpdftools.desktop /usr/lib/qpdftools/*
+
+	sudo rmdir /usr/lib/qpdftools
