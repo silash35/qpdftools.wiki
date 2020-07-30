@@ -15,11 +15,11 @@ Building packages and maintaining them is a difficult task, we currently do not 
 
 It is simple to install Qpdf Tools on Debian-based distributions. Just add run these commands in the terminal:
 
-`sudo add-apt-repository ppa:silash35/qpdftools`
+	sudo add-apt-repository ppa:silash35/qpdftools
 
-`sudo apt-get update`
+	sudo apt-get update
 
-`sudo apt install qpdftools`
+	sudo apt install qpdftools
 
 If for some reason the installation does not work, first open an issue, then manually install the latest .deb package available for download at [this link](https://github.com/silash35/qpdftools/releases)
 
