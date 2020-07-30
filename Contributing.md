@@ -10,7 +10,7 @@ If you are here you want to help, thank you very much. Well, so I will list some
 
 # Workflow
 
-What stages of Qpdf Tools development? Here is a guide for not getting lost (including myself).
+What stages of Qpdf Tools development? Here is a guide for not getting lost (This guide also helps me to remember what I have to do).
 
 1. As the project is still small, there is no need to fully implement git-flow. Only 2 branches are sufficient for now.
 New features are developed in the "develop" branch and from time to time this branch is merged with the master. When this occurs, a new release is created using [Semantic Versioning](https://semver.org/) X.Y.Z (when z = 0, z is omitted).
@@ -46,3 +46,13 @@ When everything ready, time to run the commands:
 	debsign qpdftools_VERSION_source.changes
 
 	dput ppa:silash35/qpdftools qpdftools_VERSION_source.changes
+
+**Not on Ubuntu?** Don't freak out! You will just need to make run this command:
+
+	sudo debootstrap --arch amd64 focal /ubuntu http://archive.ubuntu.com/ubuntu
+
+When the command finishes to execute, you will have the Ubuntu focal installed on /ubuntu folder. Now just do a chroot:
+
+	sudo chroot /ubuntu
+
+For some reason, the `debsign` command doesn't work inside the chroot environment, so you will have do execute outside the chroot. You will need to install the `devscripts` package
