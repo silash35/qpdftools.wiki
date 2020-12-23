@@ -43,7 +43,7 @@ Finally, open the terminal in the project folder and run the following commands:
 
 	mkdir build
 	cd build
-	cmake ..
+	cmake -DCMAKE_BUILD_TYPE=Release ..
 	make
 
 and then the process of compiling Qpdf Tools will start. To install, run the command below as root (sudo)
