@@ -21,20 +21,26 @@ New features are developed in the "develop" branch and from time to time this br
 
 All you need to is get into the resources directory and run the following commands:
 
-	find . -name "*.png" -type f -delete
+```shell
+find . -name "*.png" -type f -delete
 
-	for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x}x${x}/apps/qpdftools.png -w ${x} qpdftools.svg ; done
+for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x}x${x}/apps/qpdftools.png -w ${x} qpdftools.svg ; done
+```
 
 Do not forget to manually update the "hicolor/scalable" folder
 
 4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository.
 To update the md5sums you will need to run this command:
 
-	updpkgsums
+```shell
+updpkgsums
+```
 
 Remember to run this command inside the AUR repository (ALWAYS the SSH repository, never the HTTPS):
 
-	makepkg --printsrcinfo > .SRCINFO
+```shell
+makepkg --printsrcinfo > .SRCINFO
+```
 
 5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
    * debian/changelog (use `date` command to get the new date to put in the changelog)
@@ -44,18 +50,24 @@ Remember to run this command inside the AUR repository (ALWAYS the SSH repositor
 
 When everything ready, time to run the commands:
 
-	debuild -S
+```shell
+debuild -S
 
-	debsign qpdftools_VERSION_source.changes
+debsign qpdftools_VERSION_source.changes
 
-	dput ppa:silash35/qpdftools qpdftools_VERSION_source.changes
+dput ppa:silash35/qpdftools qpdftools_VERSION_source.changes
+```
 
 **Not on Ubuntu?** Don't freak out! You will just need to make run this command:
 
-	sudo debootstrap --arch amd64 focal /ubuntu http://archive.ubuntu.com/ubuntu
+```shell
+sudo debootstrap --arch amd64 focal /ubuntu http://archive.ubuntu.com/ubuntu
+```
 
 When the command finishes to execute, you will have the Ubuntu focal installed on /ubuntu folder. Now just do a chroot:
 
-	sudo chroot /ubuntu
+```shell
+sudo chroot /ubuntu
+```
 
 For some reason, the `debsign` command doesn't work inside the chroot environment, so you will have do execute outside the chroot. You will need to install the `devscripts` package
