@@ -43,7 +43,7 @@ makepkg --printsrcinfo > .SRCINFO
 ```
 
 5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
-   * debian/changelog (use `date` command to get the new date to put in the changelog)
+   * debian/changelog (use date command (`LANG=C date -R`) to get the new date to put in the changelog)
    * debian/control
    * debian/postinst
    * debian/postrm
