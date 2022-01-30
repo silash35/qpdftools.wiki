@@ -29,7 +29,7 @@ for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x
 
 Do not forget to manually update the "hicolor/scalable" folder
 
-4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the [qpdftools- packages](https://github.com/silash35/qpdftools-packages) repository.
+4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file both in AUR and in the packages folder of this repository.
 To update the md5sums you will need to run this command:
 
 ```shell
