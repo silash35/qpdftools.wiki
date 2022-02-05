@@ -12,4 +12,4 @@ With Qpdf Tools, you can easily compress, split, merge, and even rotate your pdf
 
 1. See **[Installation](https://github.com/silash35/qpdftools/wiki/Installation)** page, if you want to install Qpdf Tools
 2. See **[Contributing](https://github.com/silash35/qpdftools/wiki/Contributing)** page, if you want to contribute to this project (Please help)
-2. See **[Stapler](https://github.com/silash35/qpdftools/wiki/Contributing)** page, if you want to know why Qpdf Tools doesn't use Stapler anymore
+2. See **[Stapler](https://github.com/silash35/qpdftools/wiki/Stapler)** page, if you want to know why Qpdf Tools doesn't use Stapler anymore
