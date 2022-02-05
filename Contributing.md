@@ -13,7 +13,7 @@ If you are here you want to help, thank you very much. Well, so I will list some
 What stages of Qpdf Tools development? Here is a guide for not getting lost (This guide also helps me to remember what I have to do).
 
 1. As the project is still small, there is no need to fully implement git-flow. Only 2 branches are sufficient for now.
-New features are developed in the "develop" branch and from time to time this branch is merged with the master. When this occurs, a new release is created using [Semantic Versioning](https://semver.org/) X.Y.Z (when z = 0, z is omitted).
+New features are developed in the "develop" branch and from time to time this branch is merged with the master. Whenever relevant, a new release is created using [Semantic Versioning](https://semver.org/) X.Y.Z (when z = 0, z is omitted).
 2. When a new release is released it is necessary to update the version number in the following project files:
    * CMakeLists.txt
    * resources/qpdftools.desktop
