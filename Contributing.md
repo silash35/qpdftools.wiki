@@ -4,9 +4,11 @@ If you are here you want to help, thank you very much. Well, so I will list some
 
 - Use Qpdf Tools and find bugs. It's easy, you don't even need to know programming. If you find any bugs, create an issue so I can fix them.
 - Do you know any different languages? Help us translate the program for more people to have access to Qpdf Tools.
-- Contribute to the project [Stapler](https://github.com/hellerbarde/stapler). The people there need help too.
 - Create and maintain packages for other Linux distributions.
 - Put your hand on the code and add new features to Qpdf Tools or fix some issues. Improve the code in some way.
+- Contribute to the project [Ghostscript](https://www.ghostscript.com/). Just because it's a large, well-maintained project doesn't mean new help isn't welcome.
+- Contribute to the project [QPDF](https://github.com/qpdf/qpdf). The people there need help too.
+- Contribute to the project [Stapler](https://github.com/hellerbarde/stapler). Qpdf Tools no longer uses Stapler, but we continue to wish success to the project that was part of our history.
 
 # Workflow
 
