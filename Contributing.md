@@ -50,11 +50,14 @@ makepkg --printsrcinfo > .SRCINFO
    - debian/postinst
    - debian/postrm
 
-If you are doing this for the first time, you will need to install some packages:
+If you are doing this for the first time, you will need to install the devscripts package:
 
 ```shell
 sudo apt install devscripts
 ```
+And of course, download the source code in the [releases](https://github.com/silash35/qpdftools/releases) page and rename it using the follow structure, substituting VERSION for the version of the package:
+
+`qpdftools_VERSION.orig.tar.gz`
 
 When everything ready, time to run the commands:
 
