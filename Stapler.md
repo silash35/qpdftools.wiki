@@ -1,3 +1,5 @@
+# Why don't we use Stapler anymore?
+
 As of version 2.0, Qpdf Tools no longer uses Stapler to manipulate PDFs and instead uses QPDF. The main reasons for the change were:
 
 - Stapler does not have a .deb package. So whenever someone installed Qpdf Tools on a debian-based distribution, a script was run that installed Stapler through the Python package manager (The Pip).
