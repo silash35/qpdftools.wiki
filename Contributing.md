@@ -18,7 +18,7 @@ What stages of Qpdf Tools development? Here is a guide for not getting lost (Thi
    New features are developed in the "develop" branch and from time to time this branch is merged with the master. Whenever relevant, a new release is created using [Semantic Versioning](https://semver.org/) X.Y.Z (when z = 0, z is omitted).
 2. When a new release is released it is necessary to update the version number in the following project files:
    - CMakeLists.txt
-   - resources/qpdftools.desktop
+   - resources/io.github.silash35.qpdftools.appdata.xml
 3. If the application's icon was updated, it is necessary to update every available sizes.
 
 All you need to is get into the resources directory and run the following commands:
