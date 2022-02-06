@@ -25,8 +25,10 @@ All you need to is get into the resources directory and run the following comman
 
 ```shell
 find . -name "*.png" -type f -delete
+```
 
-for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x}x${x}/apps/qpdftools.png -w ${x} qpdftools.svg ; done
+```shell
+for x in 16 22 24 32 36 48 64 72 96 128 192 256 512 ; do inkscape -o hicolor/${x}x${x}/apps/io.github.silash35.qpdftools.png -w ${x} io.github.silash35.qpdftools.svg ; done
 ```
 
 Do not forget to manually update the "hicolor/scalable" folder
