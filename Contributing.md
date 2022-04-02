@@ -32,8 +32,6 @@ All you need to is get into the resources directory and run generateIcons script
 5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
    - debian/changelog (use date command (`LANG=C date -R`) to get the new date to put in the changelog)
    - debian/control
-   - debian/postinst
-   - debian/postrm
 
 If you are doing this for the first time, you will need to install the devscripts package:
 
