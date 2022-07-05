@@ -37,7 +37,7 @@ Then do the git clone of the project:
 
     git clone https://github.com/silash35/qpdftools.git
 
-Check if you have installed the necessary dependencies in your distribution to compile a project in Qt. If you don't know, just install Qtcreator (In Debian-based distros, such as Ubuntu and Linux Mint, it is also necessary to install the "qt5-default" package).
+Check if you have installed the necessary build dependencies to compile the project. For Debian based distributions they are described in the [control file](https://github.com/silash35/qpdftools/blob/master/packages/dpkg/qpdftools/debian/control), in the "Build-Depends" line (You don't need to install the "debhelper" package as it is only needed to make the .deb package). In other distributions, the same packages are needed, but they may come under different names.
 
 Finally, open the terminal in the project folder and run the following commands:
 
@@ -46,8 +46,16 @@ Finally, open the terminal in the project folder and run the following commands:
     cmake -DCMAKE_BUILD_TYPE=Release ..
     make
 
-and then the process of compiling Qpdf Tools will start. To install, run the command below as root (sudo)
+and then the process of compiling Qpdf Tools will start. When it finishes, run the command below as root (sudo) to install Qpdf Tools in your system:
 
     make install
 
-[comment]: <> (The uninstall command is out of date. That's why the section has been removed, until this is fixed.)
+### Uninstall
+
+To uninstall Qpdf Tools when installed using the "make install" command, just manually delete all the files described in the "install_manifest.txt" file.
+
+A more dangerous alternative, if you are in a hurry, is to run the command below as root:
+
+    sudo xargs rm < install_manifest.txt
+
+to automatically delete each of the files
