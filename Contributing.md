@@ -27,43 +27,11 @@ All you need to is get into the resources directory and run generateIcons script
 ./generateIcons.sh
 ```
 
-4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file in the packages folder of this repository. A Github Action will publish to AUR automagicaly
+4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file in the packages folder of this repository. A Github Action will publish to AUR automagically
 
 5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
    - debian/changelog (use date command (`LANG=C date -R`) to get the new date to put in the changelog)
    - debian/control
+   - The Publish on Launchpad Workflow (ppa.yml)
 
-If you are doing this for the first time, you will need to install the devscripts package:
-
-```shell
-sudo apt install devscripts
-```
-And of course, download the source code in the [releases](https://github.com/silash35/qpdftools/releases) page and rename it using the follow structure, substituting VERSION for the version of the package:
-
-`qpdftools_VERSION.orig.tar.gz`
-
-When everything ready, time to run the commands:
-
-```shell
-debuild -S
-```
-```shell
-debsign qpdftools_VERSION_source.changes
-```
-```shell
-dput ppa:silash35/qpdftools qpdftools_VERSION_source.changes
-```
-
-**Not on Ubuntu?** Don't freak out! You will just need to make run this command:
-
-```shell
-sudo debootstrap --arch amd64 focal /ubuntu http://archive.ubuntu.com/ubuntu
-```
-
-When the command finishes to execute, you will have the Ubuntu focal installed on /ubuntu folder. Now just do a chroot:
-
-```shell
-sudo chroot /ubuntu
-```
-
-For some reason, the `debsign` command doesn't work inside the chroot environment, so you will have do execute outside the chroot. You will need to install the `devscripts` package
+A Github Action will publish to Launchpad PPA automagically.
