@@ -4,7 +4,6 @@ If you are here you want to help, thank you very much. Well, so I will list some
 
 - Use Qpdf Tools and find bugs. It's easy, you don't even need to know programming. If you find any bugs, create an issue, so I can fix them.
 - Do you know any different languages? Help us translate the program for more people to have access to Qpdf Tools.
-- Create and maintain packages for other Linux distributions.
 - Put your hand on the code and add new features to Qpdf Tools or fix some issues. Improve the code in some way.
 - Contribute to the project [Ghostscript](https://www.ghostscript.com/). Just because it's a large, well-maintained project doesn't mean new help isn't welcome.
 - Contribute to the project [QPDF](https://github.com/qpdf/qpdf). The people there need help too.
@@ -27,11 +26,4 @@ All you need to is get into the resources directory and run generateIcons script
 ./generateIcons.sh
 ```
 
-4. Then it is necessary to update the [AUR package](https://aur.archlinux.org/packages/qpdftools/), updating the PKGBUILD file in the packages folder of this repository. A Github Action will publish to AUR automagically
-
-5. Next, you need to update the Debian Package, both in the PPA and in the release. The files that will need attention are:
-   - debian/changelog (use date command (`LANG=C date -R`) to get the new date to put in the changelog)
-   - debian/control
-   - The Publish on Launchpad Workflow (ppa.yml)
-
-A Github Action will publish to Launchpad PPA automagically.
+4. Then it is necessary to update the [flatpak package](https://github.com/flathub/br.eng.silas.qpdftools), updating the version and the link to the .tar.gz file of the release.
